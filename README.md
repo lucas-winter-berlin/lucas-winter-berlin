@@ -10,5 +10,5 @@ IT and process architect from Berlin. I clean up systems and workflows and build
 
 - 🔭 Currently: Open Practice, a freely accessible knowledge platform (Open Knowledge), AI agents and automation
 - 🌱 Tech: Python, TypeScript/Node.js, Docker/Linux, Shopify, LLM APIs
-- 📫 Contact: lucas.winter@mailbox.org
+- 📫 Contact: via Linked.in
 - 📄 More: [LinkedIn](https://www.linkedin.com/in/lucas-winter-berlin/) · [open-practice.org](https://open-practice.org)
